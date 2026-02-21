@@ -1,0 +1,21 @@
+[package]
+name = "taskman"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ratatui = "0.24"
+crossterm = "0.27"
+rusqlite = { version = "0.30", features = ["bundled"] }
+clap = { version = "4", features = ["derive"] }
+chrono = "0.4"
+anyhow = "1"
+dirs = "5"
+
+[[bin]]
+name = "taskman"
+path = "src/main.rs"
+
+[lib]
+name = "taskman"
+path = "src/lib.rs"
